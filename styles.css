@@ -4,6 +4,7 @@ html {
   background: #cfcfcf;
   background-image: url(big\ picture.jpg);
   background-size: cover;
+  font-family: sans-serif;
 }
 
 .container {
